@@ -1,18 +1,17 @@
-# 微圈 MicroCircle - Web 管理后台
+# 微圈 MicroCircle — Web 管理后台
 
-## 技术栈
-Vue 3 + Vite + Element Plus + Vue Router + ECharts
+基于「大圈 + 小圈」双层架构的校园内容分享平台，本仓库为**平台管理员使用的 Web 管理后台**。
 
-## 启动
+- 前端：Vue 3 + Vite + Element Plus + Vue Router + ECharts
+- 演示地址：https://microcircle-admin.netlify.app
+- 接口契约：[docs/api.md](docs/api.md)
+
+> 当前数据为前端 Mock（测试数据），不依赖后端即可独立运行。
+
+---
+
+## 快速开始
+
+```bash
 npm install
 npm run dev
-打开 http://localhost:5173
-
-## 目录说明
-- src/api       接口层（当前返回 Mock 数据）
-- src/views     页面
-- src/layout    后台布局
-- src/router    路由与登录守卫
-
-## 当前进度
-用户 / 内容 / 圈子 / 举报 / 统计 五个页面已建占位，正在逐个实现
